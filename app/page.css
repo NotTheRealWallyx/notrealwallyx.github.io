@@ -274,6 +274,18 @@ body {
 		width: 1.5rem;
 		height: 1.5rem;
 	}
+
+	.darkmode-btn {
+		top: 0;
+		right: 1rem;
+		bottom: auto;
+		height: var(--mobile-logo-height);
+		display: flex;
+		align-items: center;
+		writing-mode: horizontal-tb;
+		transform: none;
+		font-size: 0.85rem;
+	}
 }
 
 body.dark {

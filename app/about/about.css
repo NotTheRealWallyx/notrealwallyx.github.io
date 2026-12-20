@@ -203,14 +203,6 @@ body:not(.dark) {
 		min-width: 0;
 		max-width: 100%;
 	}
-	.about-desc {
-		padding-left: 1.2rem;
-		padding-right: 1.2rem;
-	}
-	.about-main {
-		padding-left: 1.2rem;
-		padding-right: 1.2rem;
-	}
 }
 
 @media (max-width: 700px), (max-height: 500px) {
