@@ -1,6 +1,7 @@
 .about-container {
 	max-width: 1200px;
-	margin: 0 auto;
+	margin-right: auto;
+	margin-left: max(calc(var(--menu-width) + 0.5rem), calc((100% - 1200px) / 2));
 	padding: 5.5rem 1rem 4rem;
 	background: var(--bg);
 	color: var(--fg);
@@ -202,9 +203,6 @@ body:not(.dark) {
 		min-width: 0;
 		max-width: 100%;
 	}
-	.about-container {
-		padding: 6.5rem 0.5rem 2rem;
-	}
 	.about-desc {
 		padding-left: 1.2rem;
 		padding-right: 1.2rem;
@@ -215,8 +213,10 @@ body:not(.dark) {
 	}
 }
 
-@media (min-width: 600px) and (max-width: 1400px) {
+@media (max-width: 700px), (max-height: 500px) {
 	.about-container {
-		margin-left: 120px;
+		margin-left: auto;
+		padding: calc(var(--mobile-logo-height) + var(--mobile-nav-height) + 1.5rem)
+			1rem 2rem;
 	}
 }
