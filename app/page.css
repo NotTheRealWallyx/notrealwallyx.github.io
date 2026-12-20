@@ -114,8 +114,9 @@ body {
 }
 
 .container {
-	min-height: 100vh;
+	min-height: 100dvh;
 	width: 100%;
+	padding-left: var(--menu-width);
 	display: flex;
 	flex-direction: column;
 	align-items: center;
@@ -129,8 +130,9 @@ body {
 	display: flex;
 	align-items: center;
 	justify-content: center;
-	min-height: 100vh;
+	min-height: 100dvh;
 	width: 100%;
+	padding-inline: 1rem;
 	position: relative;
 	z-index: 1;
 	text-align: center;
@@ -230,7 +232,7 @@ body {
 
 @media (max-width: 500px) {
 	.headline {
-		font-size: 1.2rem;
+		font-size: clamp(1.1rem, 5vw, 2rem);
 	}
 	.logo {
 		font-size: 1.2rem;
@@ -241,6 +243,10 @@ body {
 }
 
 @media (max-width: 700px) {
+	.container {
+		padding-left: 0;
+	}
+
 	.logo {
 		position: fixed;
 		top: 0;
