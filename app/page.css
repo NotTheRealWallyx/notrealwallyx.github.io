@@ -83,8 +83,8 @@ body {
 	border-radius: 1px;
 }
 
-/* Mobile: underline below the text */
-@media (max-width: 700px) {
+/* Mobile (and short landscape screens): underline below the text */
+@media (max-width: 700px), (max-height: 500px) {
 	.side-menu {
 		flex-direction: row;
 		width: 100vw;
@@ -95,13 +95,15 @@ body {
 		top: var(--mobile-logo-height);
 		justify-content: center;
 		align-items: center;
-		gap: 1.5rem;
+		gap: clamp(0.75rem, 4vw, 1.5rem);
+		padding-inline: 0.75rem;
 		box-shadow: 0 1px 0 0 rgba(0, 0, 0, 0.03);
 	}
 	.side-menu a {
 		writing-mode: initial;
 		transform: none;
-		font-size: 1rem;
+		font-size: clamp(0.85rem, 3.8vw, 1rem);
+		white-space: nowrap;
 	}
 	.side-menu .active::after {
 		left: 50%;
@@ -242,9 +244,18 @@ body {
 	}
 }
 
-@media (max-width: 700px) {
+@media (max-width: 700px), (max-height: 500px) {
 	.container {
 		padding-left: 0;
+		padding-top: calc(var(--mobile-logo-height) + var(--mobile-nav-height));
+	}
+
+	.center-content {
+		min-height: calc(
+			100dvh -
+			var(--mobile-logo-height) -
+			var(--mobile-nav-height)
+		);
 	}
 
 	.logo {
